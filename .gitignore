@@ -1,0 +1,35 @@
+﻿# ── Python bytecode ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ── Trained ML models (re-generated on first training run) ───────────────────
+models/pipeline.pkl
+models/best_model.pkl
+models/model_results.pkl
+models/encoders.pkl
+
+# ── SQLite database (user data — keep out of repo) ───────────────────────────
+madboytoyz.db
+*.db-shm
+*.db-wal
+
+# ── Generated data directories ───────────────────────────────────────────────
+data/processed/
+data/sample/
+reports/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
+
+# ── Temp test scripts (cleaned up after use) ─────────────────────────────────
+_test_*.py

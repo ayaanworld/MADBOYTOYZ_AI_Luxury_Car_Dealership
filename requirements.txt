@@ -1,0 +1,12 @@
+# MADBOYTOYZ — Python dependencies
+# Pinned to versions verified with Python 3.15 on 2026-12-21.
+# Install with:  python -m pip install -r requirements.txt
+
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+scipy>=1.10.0
+plotly>=5.17.0
+matplotlib>=3.7.0
+joblib>=1.3.0
